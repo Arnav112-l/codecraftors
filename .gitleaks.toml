@@ -1,0 +1,10 @@
+# Gitleaks configuration for CodeCrafters Shell Challenge
+# This configuration extends the default gitleaks rules
+
+[extend]
+useDefault = true
+
+# Optional: Add any specific paths to ignore
+# [allowlist]
+# paths = []
+# regexes = []
